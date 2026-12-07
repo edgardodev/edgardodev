@@ -14,6 +14,8 @@ I have completed my academic coursework and internship requirements in Software 
 
 My focus is on requirements gathering, business logic, workflow automation, web applications, integrations, functional testing, and AI-assisted software development. I value clear communication, well-defined deliverables, and solutions that address real business needs.
 
+LogicGrit has completed Meta business verification as an individual business. LogicGrit Lía is still in development; Meta app review and Tech Provider access verification are not claimed as approved.
+
 ## What I can help with
 
 - Responsive business websites, landing pages, and product catalogs
